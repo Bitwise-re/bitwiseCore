@@ -2,5 +2,9 @@
 name = "bitwiseCore"
 version = "0.1.0"
 edition = "2024"
+authors = ["Bitwise contact@bitwise.re"]
 
 [dependencies]
+dotenvy = "0.15"
+serenity = "0.12"
+tokio = { version = "1", features = ["full"] }
